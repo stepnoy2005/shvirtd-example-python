@@ -26,3 +26,10 @@ services:
     networks:
       backend:
         ipv4_address: 172.20.0.10
+
+networks:
+  backend:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.20.0.0/24
